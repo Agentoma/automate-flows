@@ -13,4 +13,4 @@ This repo collects the flows I actually use, starting with [LlamaLab Automate](h
 ## Links
 
 - Hub: [linktr.ee/Adrielom](https://linktr.ee/Adrielom)
-- Buy me a coffee: TBD
+- Buy me a coffee: [buymeacoffee.com/visionai](https://buymeacoffee.com/visionai)
